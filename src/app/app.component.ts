@@ -8,5 +8,9 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.scss'
 })
 export class AppComponent {
-  title = 'ng-foundation';
+  title2 = 'My App';
+  counter = 1
+  increment() {
+    this.counter++;
+  }
 }
